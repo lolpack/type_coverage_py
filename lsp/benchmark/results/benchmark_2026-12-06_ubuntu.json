@@ -1,0 +1,4311 @@
+{
+  "timestamp": "2026-12-06T03:55:29.647247+00:00",
+  "date": "2026-12-06",
+  "type_checkers": [
+    "pyright",
+    "pyrefly",
+    "ty",
+    "zuban"
+  ],
+  "type_checker_versions": {
+    "pyright": "1.1.414",
+    "pyrefly": "1.5.2",
+    "ty": "1.2.0",
+    "zuban": "0.11.1"
+  },
+  "package_count": 53,
+  "runs_per_package": 100,
+  "aggregate": {
+    "pyright": {
+      "packages_tested": 53,
+      "total_runs": 5300,
+      "total_ok": 5091,
+      "total_found": 4009,
+      "total_valid": 4003,
+      "avg_latency_ms": 31.262924393078762,
+      "min_latency_ms": 10.23882117709718,
+      "max_latency_ms": 294.139673222263,
+      "ok_rate": 96.0566037735849,
+      "success_rate": 75.52830188679245
+    },
+    "pyrefly": {
+      "packages_tested": 53,
+      "total_runs": 5300,
+      "total_ok": 5200,
+      "total_found": 4542,
+      "total_valid": 4145,
+      "avg_latency_ms": 20.598737665159447,
+      "min_latency_ms": 2.003553889996965,
+      "max_latency_ms": 788.4834390001743,
+      "ok_rate": 98.11320754716981,
+      "success_rate": 78.20754716981132
+    },
+    "ty": {
+      "packages_tested": 53,
+      "total_runs": 5300,
+      "total_ok": 5299,
+      "total_found": 4832,
+      "total_valid": 4305,
+      "avg_latency_ms": 4.491360382277931,
+      "min_latency_ms": 0.9376279800153497,
+      "max_latency_ms": 39.778244719987015,
+      "ok_rate": 99.9811320754717,
+      "success_rate": 81.22641509433961
+    },
+    "zuban": {
+      "packages_tested": 53,
+      "total_runs": 5300,
+      "total_ok": 5010,
+      "total_found": 4577,
+      "total_valid": 4053,
+      "avg_latency_ms": 9.172028218870775,
+      "min_latency_ms": 1.518184749993452,
+      "max_latency_ms": 35.07241362498803,
+      "ok_rate": 94.52830188679245,
+      "success_rate": 76.47169811320754
+    }
+  },
+  "results": [
+    {
+      "package_name": "aiohttp",
+      "github_url": "https://github.com/aio-libs/aiohttp",
+      "ranking": 1,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 88,
+          "found_pct": 88.0,
+          "valid_count": 88,
+          "valid_pct": 88.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 5.510147999984838,
+            "p95": 75.3202220000162,
+            "min": 0.7359150000070258,
+            "max": 1579.526688000044,
+            "mean": 30.80010757999844
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 88,
+          "valid_pct": 88.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.8007870000124058,
+            "p95": 47.92038599998705,
+            "min": 0.3349660000253607,
+            "max": 256.15397300003906,
+            "mean": 11.379188510002791
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 87,
+          "valid_pct": 87.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.46777200003589314,
+            "p95": 30.366000000014992,
+            "min": 0.2642759999957889,
+            "max": 109.23816899997973,
+            "mean": 5.064530640003113
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 0,
+          "ok_pct": 0.0,
+          "found_count": 0,
+          "found_pct": 0.0,
+          "valid_count": 0,
+          "valid_pct": 0.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": null,
+            "p95": null,
+            "min": null,
+            "max": null,
+            "mean": null
+          }
+        }
+      }
+    },
+    {
+      "package_name": "airflow",
+      "github_url": "https://github.com/apache/airflow",
+      "ranking": 2,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 60,
+          "found_pct": 60.0,
+          "valid_count": 60,
+          "valid_pct": 60.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 7.390135999969516,
+            "p95": 196.79178999996338,
+            "min": 0.5340810000120655,
+            "max": 775.1268750000122,
+            "mean": 42.20364857000391
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 79,
+          "found_pct": 79.0,
+          "valid_count": 72,
+          "valid_pct": 72.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.2012189999713883,
+            "p95": 96.95535800000243,
+            "min": 0.23851299999932962,
+            "max": 236.86321899998575,
+            "mean": 13.973904239994681
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 82,
+          "found_pct": 82.0,
+          "valid_count": 62,
+          "valid_pct": 62.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.0895940000400515,
+            "p95": 19.242165000036948,
+            "min": 0.25550899999871035,
+            "max": 148.0626540000003,
+            "mean": 5.31534065000244
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 83,
+          "found_pct": 83.0,
+          "valid_count": 57,
+          "valid_pct": 57.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.8883309999987432,
+            "p95": 114.6398860000204,
+            "min": 0.3092279999918901,
+            "max": 686.3333999999668,
+            "mean": 17.20724783000378
+          }
+        }
+      }
+    },
+    {
+      "package_name": "ansible",
+      "github_url": "https://github.com/ansible/ansible",
+      "ranking": 3,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 69,
+          "found_pct": 69.0,
+          "valid_count": 69,
+          "valid_pct": 69.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 3.603855000051226,
+            "p95": 73.1629699999985,
+            "min": 0.8555670000305327,
+            "max": 1041.2823260001005,
+            "mean": 27.675627540013465
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 58,
+          "valid_pct": 58.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.2275169999611535,
+            "p95": 13.128384999959053,
+            "min": 0.31050999996296014,
+            "max": 28.997425000056865,
+            "mean": 3.0000311999936002
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 70,
+          "valid_pct": 70.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4464410000082353,
+            "p95": 11.01446699999542,
+            "min": 0.2713209999001265,
+            "max": 88.66017599996212,
+            "mean": 3.46639952999908
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 69,
+          "valid_pct": 69.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.36269800000354735,
+            "p95": 21.772263000002567,
+            "min": 0.20675600001140992,
+            "max": 267.6365239999541,
+            "mean": 8.22902055000327
+          }
+        }
+      }
+    },
+    {
+      "package_name": "black",
+      "github_url": "https://github.com/psf/black",
+      "ranking": 6,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 45,
+          "found_pct": 45.0,
+          "valid_count": 45,
+          "valid_pct": 45.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.997747000018535,
+            "p95": 68.44913700001598,
+            "min": 0.7553289999577828,
+            "max": 476.1802619999571,
+            "mean": 14.987852720003048
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 45,
+          "found_pct": 45.0,
+          "valid_count": 45,
+          "valid_pct": 45.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.760821999961081,
+            "p95": 11.11946099990746,
+            "min": 0.2581620000228213,
+            "max": 29.19320700004846,
+            "mean": 2.003553889996965
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 47,
+          "found_pct": 47.0,
+          "valid_count": 46,
+          "valid_pct": 46.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3691969999408684,
+            "p95": 5.89816100000462,
+            "min": 0.21893999996791536,
+            "max": 8.524109000063618,
+            "mean": 0.9500992100004169
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 98,
+          "ok_pct": 98.0,
+          "found_count": 47,
+          "found_pct": 47.0,
+          "valid_count": 45,
+          "valid_pct": 45.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3585009999369504,
+            "p95": 6.028023999988363,
+            "min": 0.20359200004804734,
+            "max": 1251.3662979999935,
+            "mean": 13.760781316322284
+          }
+        }
+      }
+    },
+    {
+      "package_name": "boto3",
+      "github_url": "https://github.com/boto/boto3",
+      "ranking": 7,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 89,
+          "found_pct": 89.0,
+          "valid_count": 89,
+          "valid_pct": 89.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.178391000029478,
+            "p95": 27.10574600007476,
+            "min": 0.698904000046241,
+            "max": 564.2548969999552,
+            "mean": 12.007987750001803
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 93,
+          "found_pct": 93.0,
+          "valid_count": 92,
+          "valid_pct": 92.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.5009319999990112,
+            "p95": 8.503668999992442,
+            "min": 0.26264799998898525,
+            "max": 65.5001180000454,
+            "mean": 2.843408609993503
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 89,
+          "valid_pct": 89.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.43209899990870326,
+            "p95": 6.913665999945806,
+            "min": 0.2662339999233154,
+            "max": 22.0409449999579,
+            "mean": 1.2037063500088152
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4622449999942546,
+            "p95": 10.413956999968832,
+            "min": 0.24410100002114632,
+            "max": 106.71023599991258,
+            "mean": 3.0122461599989947
+          }
+        }
+      }
+    },
+    {
+      "package_name": "botocore",
+      "github_url": "https://github.com/boto/botocore",
+      "ranking": 8,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 95,
+          "valid_pct": 95.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 4.0040479999561285,
+            "p95": 63.67412700001296,
+            "min": 0.9591809999847101,
+            "max": 1268.50304900006,
+            "mean": 29.304467980009576
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 93,
+          "valid_pct": 93.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.5629130000434088,
+            "p95": 9.63644800003749,
+            "min": 0.34292200007257634,
+            "max": 28.478263000010884,
+            "mean": 3.0893963300138694
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 95,
+          "valid_pct": 95.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5493230000865879,
+            "p95": 8.709880999958841,
+            "min": 0.23754699998335127,
+            "max": 45.31429599990133,
+            "mean": 2.551621879997583
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 96,
+          "valid_pct": 96.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5675599999221959,
+            "p95": 7.2985449999123375,
+            "min": 0.25368999990860175,
+            "max": 576.7160640000384,
+            "mean": 7.914382129998785
+          }
+        }
+      }
+    },
+    {
+      "package_name": "celery",
+      "github_url": "https://github.com/celery/celery",
+      "ranking": 9,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 77,
+          "found_pct": 77.0,
+          "valid_count": 77,
+          "valid_pct": 77.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 4.5232669999677455,
+            "p95": 68.78614100003233,
+            "min": 0.9203570000408945,
+            "max": 1551.929757000039,
+            "mean": 29.13412892000565
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 81,
+          "found_pct": 81.0,
+          "valid_count": 65,
+          "valid_pct": 65.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.3619110000036017,
+            "p95": 8.289522999916699,
+            "min": 0.2960489999850324,
+            "max": 43.75399000002744,
+            "mean": 2.8117671399991195
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 92,
+          "found_pct": 92.0,
+          "valid_count": 74,
+          "valid_pct": 74.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5262390000098094,
+            "p95": 10.928581000030135,
+            "min": 0.26676499999211956,
+            "max": 27.817616000106682,
+            "mean": 2.0320028000082857
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 85,
+          "valid_pct": 85.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.49839900009374105,
+            "p95": 9.330221999903188,
+            "min": 0.23814199994376395,
+            "max": 565.8680620000496,
+            "mean": 9.463152280003442
+          }
+        }
+      }
+    },
+    {
+      "package_name": "ComfyUI",
+      "github_url": "https://github.com/comfyanonymous/ComfyUI",
+      "ranking": 14,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 68,
+          "found_pct": 68.0,
+          "valid_count": 68,
+          "valid_pct": 68.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 6.227805000094122,
+            "p95": 70.65922499998578,
+            "min": 1.266858000008142,
+            "max": 770.8169730000236,
+            "mean": 22.87035127272872
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 71,
+          "found_pct": 71.0,
+          "valid_count": 68,
+          "valid_pct": 68.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.0750069999166953,
+            "p95": 19.622758000082285,
+            "min": 0.3618270000060875,
+            "max": 47.557198999925276,
+            "mean": 4.941669460002913
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 83,
+          "found_pct": 83.0,
+          "valid_count": 71,
+          "valid_pct": 71.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5511770000339311,
+            "p95": 15.13410899997325,
+            "min": 0.2566760000490831,
+            "max": 120.62062800009699,
+            "mean": 4.658356350001895
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 83,
+          "found_pct": 83.0,
+          "valid_count": 62,
+          "valid_pct": 62.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.41798999995990016,
+            "p95": 25.755971999956273,
+            "min": 0.2627290000418725,
+            "max": 1169.5711400000164,
+            "mean": 17.93298623000851
+          }
+        }
+      }
+    },
+    {
+      "package_name": "cryptography",
+      "github_url": "https://github.com/pyca/cryptography",
+      "ranking": 15,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 77,
+          "found_pct": 77.0,
+          "valid_count": 77,
+          "valid_pct": 77.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 3.831277000017508,
+            "p95": 45.51639500004967,
+            "min": 0.7610280000562852,
+            "max": 542.0414980000032,
+            "mean": 17.796034559994496
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 93,
+          "found_pct": 93.0,
+          "valid_count": 92,
+          "valid_pct": 92.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.0827339999650576,
+            "p95": 10.42212599998038,
+            "min": 0.27085099998203077,
+            "max": 66.32935900006487,
+            "mean": 3.5837815099955606
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 93,
+          "valid_pct": 93.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5010930000253211,
+            "p95": 5.837931999963075,
+            "min": 0.296458999969218,
+            "max": 12.815623000051346,
+            "mean": 1.2594089500009886
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 93,
+          "valid_pct": 93.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.38117499991585646,
+            "p95": 15.233550999937506,
+            "min": 0.22251000007145194,
+            "max": 163.2284190000064,
+            "mean": 3.6437703199931093
+          }
+        }
+      }
+    },
+    {
+      "package_name": "dask",
+      "github_url": "https://github.com/dask/dask",
+      "ranking": 16,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 74,
+          "found_pct": 74.0,
+          "valid_count": 74,
+          "valid_pct": 74.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 4.862562000084836,
+            "p95": 51.650902999995196,
+            "min": 0.9118110000372326,
+            "max": 865.7811859999356,
+            "mean": 20.717765686871452
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 78,
+          "found_pct": 78.0,
+          "valid_count": 76,
+          "valid_pct": 76.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.8140079999966474,
+            "p95": 25.37003600002663,
+            "min": 0.3352159999394644,
+            "max": 124.23357600005147,
+            "mean": 5.75904163999553
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 84,
+          "found_pct": 84.0,
+          "valid_count": 75,
+          "valid_pct": 75.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5995579999762413,
+            "p95": 9.23479799996585,
+            "min": 0.25663500002792716,
+            "max": 58.322373000009975,
+            "mean": 3.102123120002034
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 85,
+          "found_pct": 85.0,
+          "valid_count": 74,
+          "valid_pct": 74.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.7045429999834596,
+            "p95": 53.94258599994828,
+            "min": 0.23099200006981846,
+            "max": 730.3047929999593,
+            "mean": 13.200120079999351
+          }
+        }
+      }
+    },
+    {
+      "package_name": "django",
+      "github_url": "https://github.com/django/django",
+      "ranking": 18,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 97,
+          "valid_pct": 97.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 4.100020999999288,
+            "p95": 175.95149900000706,
+            "min": 1.066923000053066,
+            "max": 1490.117951000002,
+            "mean": 40.482578690001674
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 95,
+          "valid_pct": 95.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.9937169999147955,
+            "p95": 7.750898000040252,
+            "min": 0.3689260000783179,
+            "max": 21.022721999997884,
+            "mean": 2.2707408400003715
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 98,
+          "found_pct": 98.0,
+          "valid_count": 98,
+          "valid_pct": 98.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5916880000995661,
+            "p95": 13.065297000025566,
+            "min": 0.2991730000303505,
+            "max": 43.612232999976186,
+            "mean": 2.7683312000021942
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 98,
+          "found_pct": 98.0,
+          "valid_count": 96,
+          "valid_pct": 96.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.6113549999327006,
+            "p95": 32.5013400000671,
+            "min": 0.28036600008363166,
+            "max": 547.1664550000241,
+            "mean": 10.854119739993848
+          }
+        }
+      }
+    },
+    {
+      "package_name": "fastapi",
+      "github_url": "https://github.com/fastapi/fastapi",
+      "ranking": 19,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 58,
+          "found_pct": 58.0,
+          "valid_count": 58,
+          "valid_pct": 58.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.189101999988452,
+            "p95": 49.25014800005556,
+            "min": 0.7609269999875323,
+            "max": 1075.2796360000048,
+            "mean": 17.63593313000456
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 59,
+          "valid_pct": 59.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.2081039999429777,
+            "p95": 7.704371000045285,
+            "min": 0.3894870000067385,
+            "max": 27.174617000014223,
+            "mean": 2.1479698200027997
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 59,
+          "valid_pct": 59.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.6503440000642513,
+            "p95": 7.552425999961088,
+            "min": 0.38214599999264465,
+            "max": 12.172248000069885,
+            "mean": 1.5417580099961015
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 76,
+          "valid_pct": 76.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3724219999412526,
+            "p95": 19.98486000002231,
+            "min": 0.2353789999460787,
+            "max": 236.55731599990304,
+            "mean": 3.9423645799979568
+          }
+        }
+      }
+    },
+    {
+      "package_name": "flask",
+      "github_url": "https://github.com/pallets/flask",
+      "ranking": 20,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 48,
+          "found_pct": 48.0,
+          "valid_count": 47,
+          "valid_pct": 47.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.280060999964917,
+            "p95": 89.53991799990035,
+            "min": 0.8136149999700137,
+            "max": 393.52846399992814,
+            "mean": 14.939053589996547
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 69,
+          "valid_pct": 69.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.205709999908322,
+            "p95": 7.689636999998584,
+            "min": 0.3796920000240789,
+            "max": 35.80242600003203,
+            "mean": 2.775031820000322
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 84,
+          "valid_pct": 84.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4393909999862444,
+            "p95": 6.922849000034148,
+            "min": 0.3110599999445185,
+            "max": 34.532561999981226,
+            "mean": 1.525043399999504
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 85,
+          "valid_pct": 85.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.39923100007399626,
+            "p95": 18.385845000011614,
+            "min": 0.24259899998924084,
+            "max": 144.22038000009252,
+            "mean": 4.335403530005806
+          }
+        }
+      }
+    },
+    {
+      "package_name": "gradio",
+      "github_url": "https://github.com/gradio-app/gradio",
+      "ranking": 21,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 84,
+          "found_pct": 84.0,
+          "valid_count": 84,
+          "valid_pct": 84.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 3.05880599989905,
+            "p95": 98.32951199996387,
+            "min": 0.8407390000684245,
+            "max": 825.1158590001069,
+            "mean": 27.2919697599923
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 90,
+          "found_pct": 90.0,
+          "valid_count": 84,
+          "valid_pct": 84.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.9659519998640462,
+            "p95": 11.610400999870762,
+            "min": 0.3748849999283266,
+            "max": 154.866673000015,
+            "mean": 4.2577837800013185
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 84,
+          "valid_pct": 84.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.6098239998664212,
+            "p95": 7.138032000057137,
+            "min": 0.29527800006690086,
+            "max": 30.174421000083385,
+            "mean": 1.8733238299819277
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 85,
+          "valid_pct": 85.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3915600000254926,
+            "p95": 17.02389199999743,
+            "min": 0.2254930000162858,
+            "max": 444.37108299985084,
+            "mean": 6.176484250006524
+          }
+        }
+      }
+    },
+    {
+      "package_name": "homeassistant",
+      "github_url": "https://github.com/home-assistant/core",
+      "ranking": 22,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 84,
+          "found_pct": 84.0,
+          "valid_count": 82,
+          "valid_pct": 82.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 6.190214000071137,
+            "p95": 103.17025399990598,
+            "min": 1.1775240000133635,
+            "max": 1406.0212370000045,
+            "mean": 34.70793757574396
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 93,
+          "found_pct": 93.0,
+          "valid_count": 85,
+          "valid_pct": 85.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.8664680001402303,
+            "p95": 44.02489700009937,
+            "min": 0.34653299985620833,
+            "max": 134.98098099989875,
+            "mean": 6.875765340016642
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 85,
+          "valid_pct": 85.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.1588459999293264,
+            "p95": 27.674491999960082,
+            "min": 0.33822099999269994,
+            "max": 91.19175799992263,
+            "mean": 5.599775190005403
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 79,
+          "valid_pct": 79.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.9509689998594695,
+            "p95": 47.50157000012223,
+            "min": 0.2764599998954509,
+            "max": 312.0044229999621,
+            "mean": 11.149151159995654
+          }
+        }
+      }
+    },
+    {
+      "package_name": "httpcore",
+      "github_url": "https://github.com/encode/httpcore",
+      "ranking": 23,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 87,
+          "found_pct": 87.0,
+          "valid_count": 87,
+          "valid_pct": 87.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 3.407919999972364,
+            "p95": 72.80591900007494,
+            "min": 0.904830000081347,
+            "max": 388.62212900016857,
+            "mean": 14.178675919997659
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 86,
+          "found_pct": 86.0,
+          "valid_count": 86,
+          "valid_pct": 86.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.182280999932118,
+            "p95": 9.969279999950231,
+            "min": 0.3086870001425268,
+            "max": 16.37245099982465,
+            "mean": 3.2110200699776215
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 91,
+          "found_pct": 91.0,
+          "valid_count": 87,
+          "valid_pct": 87.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.48947499999485444,
+            "p95": 6.420735999881799,
+            "min": 0.26736599988907983,
+            "max": 13.812449999932142,
+            "mean": 1.1864148299764565
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 91,
+          "found_pct": 91.0,
+          "valid_count": 87,
+          "valid_pct": 87.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3858110001146997,
+            "p95": 14.77883200004726,
+            "min": 0.22180799987836508,
+            "max": 87.63563499996962,
+            "mean": 2.964112769998337
+          }
+        }
+      }
+    },
+    {
+      "package_name": "httpx",
+      "github_url": "https://github.com/encode/httpx",
+      "ranking": 24,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 95,
+          "valid_pct": 95.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.967813999930513,
+            "p95": 56.90006800000447,
+            "min": 0.9077739998701873,
+            "max": 1061.8436090001069,
+            "mean": 20.20402276999903
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 96,
+          "valid_pct": 96.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.019836000044961,
+            "p95": 12.270727999975861,
+            "min": 0.3332129999762401,
+            "max": 71.42261000012695,
+            "mean": 4.013757870009158
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 96,
+          "valid_pct": 96.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4467769999791926,
+            "p95": 4.847914999800196,
+            "min": 0.27265399990028527,
+            "max": 33.208293999905436,
+            "mean": 1.2053727399847958
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 98,
+          "valid_pct": 98.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3904279999460414,
+            "p95": 13.443985999856523,
+            "min": 0.24150800004463235,
+            "max": 389.5383359999869,
+            "mean": 6.116222380012459
+          }
+        }
+      }
+    },
+    {
+      "package_name": "jinja2",
+      "github_url": "https://github.com/pallets/jinja",
+      "ranking": 26,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 73,
+          "found_pct": 73.0,
+          "valid_count": 73,
+          "valid_pct": 73.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 3.2311240001945407,
+            "p95": 54.73122399985186,
+            "min": 0.8239650001087284,
+            "max": 1104.7790850000183,
+            "mean": 21.705640629993468
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 96,
+          "valid_pct": 96.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.0456380000268837,
+            "p95": 19.835987000078603,
+            "min": 0.2665039999101282,
+            "max": 26.386645000002318,
+            "mean": 4.243748569988384
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 97,
+          "valid_pct": 97.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5205600000408594,
+            "p95": 5.909980000069481,
+            "min": 0.29960300003040174,
+            "max": 24.006622000115385,
+            "mean": 1.4355598599922814
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 100,
+          "found_pct": 100.0,
+          "valid_count": 99,
+          "valid_pct": 99.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3635779999058286,
+            "p95": 12.802144000033877,
+            "min": 0.24798699996608775,
+            "max": 203.42498099989825,
+            "mean": 3.899144599986357
+          }
+        }
+      }
+    },
+    {
+      "package_name": "langchain",
+      "github_url": "https://github.com/langchain-ai/langchain",
+      "ranking": 27,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 78,
+          "found_pct": 78.0,
+          "valid_count": 78,
+          "valid_pct": 78.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.330986000060875,
+            "p95": 67.57165900012296,
+            "min": 1.1152209999636398,
+            "max": 554.7735869999997,
+            "mean": 18.835323770006198
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 81,
+          "valid_pct": 81.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.38980800011268,
+            "p95": 11.166181999897162,
+            "min": 0.3340440000556555,
+            "max": 143.62457600009293,
+            "mean": 4.000832919989534
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 81,
+          "valid_pct": 81.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.49621499988461437,
+            "p95": 7.310451999956058,
+            "min": 0.2667609999207343,
+            "max": 97.7211530000659,
+            "mean": 2.4450188500054537
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 78,
+          "valid_pct": 78.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.34080900013577775,
+            "p95": 13.609877999897435,
+            "min": 0.23229399994306732,
+            "max": 230.36387000001923,
+            "mean": 4.685125170005904
+          }
+        }
+      }
+    },
+    {
+      "package_name": "langflow",
+      "github_url": "https://github.com/langflow-ai/langflow",
+      "ranking": 28,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 64,
+          "found_pct": 64.0,
+          "valid_count": 64,
+          "valid_pct": 64.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 4.681952000055389,
+            "p95": 81.97072600000865,
+            "min": 1.0105369999564573,
+            "max": 1110.3949629998624,
+            "mean": 36.36086466997995
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 61,
+          "valid_pct": 61.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.4695400000164227,
+            "p95": 22.756621000098676,
+            "min": 0.3216059999431309,
+            "max": 76.58054900002753,
+            "mean": 3.864792079994004
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 93,
+          "found_pct": 93.0,
+          "valid_count": 61,
+          "valid_pct": 61.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.866243000018585,
+            "p95": 9.253309000087029,
+            "min": 0.24365100011891627,
+            "max": 57.04408499991587,
+            "mean": 2.9397269700029938
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 59,
+          "valid_pct": 59.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4388649999782501,
+            "p95": 23.77962600007777,
+            "min": 0.26230900016344094,
+            "max": 172.05779500000062,
+            "mean": 5.8187190400121835
+          }
+        }
+      }
+    },
+    {
+      "package_name": "luigi",
+      "github_url": "https://github.com/spotify/luigi",
+      "ranking": 29,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.6650660001905635,
+            "p95": 38.20144899987099,
+            "min": 0.6875479998598166,
+            "max": 1825.0958959999934,
+            "mean": 27.040475949995653
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 90,
+          "found_pct": 90.0,
+          "valid_count": 87,
+          "valid_pct": 87.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.6510529999322898,
+            "p95": 11.1163999999917,
+            "min": 0.33046899989130907,
+            "max": 26.334890000043742,
+            "mean": 2.838177099997665
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 93,
+          "found_pct": 93.0,
+          "valid_count": 90,
+          "valid_pct": 90.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5138510000506358,
+            "p95": 6.9246329999259615,
+            "min": 0.24644500012982462,
+            "max": 15.392222999935257,
+            "mean": 1.3761085799774264
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 91,
+          "valid_pct": 91.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5469600000651553,
+            "p95": 9.080090999987078,
+            "min": 0.22816699993200018,
+            "max": 302.01429500016275,
+            "mean": 4.79360688000952
+          }
+        }
+      }
+    },
+    {
+      "package_name": "manim",
+      "github_url": "https://github.com/ManimCommunity/manim",
+      "ranking": 30,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 80,
+          "found_pct": 80.0,
+          "valid_count": 80,
+          "valid_pct": 80.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.7812220000669186,
+            "p95": 41.23170499997286,
+            "min": 0.8298380000724137,
+            "max": 1615.1936100000057,
+            "mean": 23.27271239000993
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 85,
+          "found_pct": 85.0,
+          "valid_count": 80,
+          "valid_pct": 80.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.6837020000366465,
+            "p95": 14.197229000046718,
+            "min": 0.36333399998511595,
+            "max": 95.97433199996885,
+            "mean": 4.713957650008069
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 89,
+          "found_pct": 89.0,
+          "valid_count": 80,
+          "valid_pct": 80.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.44908499990015116,
+            "p95": 11.734733999901437,
+            "min": 0.23580899983244308,
+            "max": 87.64917600001354,
+            "mean": 2.778391009992447
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 89,
+          "found_pct": 89.0,
+          "valid_count": 80,
+          "valid_pct": 80.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4539120000117691,
+            "p95": 24.884431000145923,
+            "min": 0.24138800017681206,
+            "max": 547.4119900000005,
+            "mean": 11.94042308001599
+          }
+        }
+      }
+    },
+    {
+      "package_name": "markitdown",
+      "github_url": "https://github.com/microsoft/markitdown",
+      "ranking": 31,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 74,
+          "found_pct": 74.0,
+          "valid_count": 74,
+          "valid_pct": 74.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 3.209392000144362,
+            "p95": 96.40415700005178,
+            "min": 0.9042490000865655,
+            "max": 771.1591160000353,
+            "mean": 21.2983078600314
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 93,
+          "found_pct": 93.0,
+          "valid_count": 83,
+          "valid_pct": 83.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.0436759998574416,
+            "p95": 15.916893999929016,
+            "min": 0.3441589999511052,
+            "max": 80.41431199990257,
+            "mean": 4.6592463299862175
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 78,
+          "valid_pct": 78.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4751040000883222,
+            "p95": 9.363062000147693,
+            "min": 0.29093099988131144,
+            "max": 15.078603000119983,
+            "mean": 1.4709364799955438
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 73,
+          "valid_pct": 73.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.41991200009761087,
+            "p95": 6.475988000147481,
+            "min": 0.24209800017160887,
+            "max": 79.06042299987348,
+            "mean": 2.16609344002336
+          }
+        }
+      }
+    },
+    {
+      "package_name": "matplotlib",
+      "github_url": "https://github.com/matplotlib/matplotlib",
+      "ranking": 33,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 30,
+          "found_pct": 30.0,
+          "valid_count": 30,
+          "valid_pct": 30.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 3.326625999989119,
+            "p95": 60.9796759999881,
+            "min": 1.000500999907672,
+            "max": 1767.6030689999607,
+            "mean": 29.253258160006226
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 30,
+          "found_pct": 30.0,
+          "valid_count": 18,
+          "valid_pct": 18.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.0929580000720307,
+            "p95": 8.362777999991522,
+            "min": 0.32836700006555475,
+            "max": 23.420307999913348,
+            "mean": 2.1551415199974144
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 61,
+          "found_pct": 61.0,
+          "valid_count": 30,
+          "valid_pct": 30.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4671359999974811,
+            "p95": 7.204761000139115,
+            "min": 0.28626399989661877,
+            "max": 12.33696700001019,
+            "mean": 1.5036223300012352
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 61,
+          "found_pct": 61.0,
+          "valid_count": 30,
+          "valid_pct": 30.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.46058600014475815,
+            "p95": 12.344305999931748,
+            "min": 0.2620769998884498,
+            "max": 534.2801310000596,
+            "mean": 8.109318140002415
+          }
+        }
+      }
+    },
+    {
+      "package_name": "networkx",
+      "github_url": "https://github.com/networkx/networkx",
+      "ranking": 34,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.8776400001788716,
+            "p95": 72.60219599993434,
+            "min": 0.9980229999655421,
+            "max": 1368.0106969998178,
+            "mean": 24.98660915000073
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 95,
+          "valid_pct": 95.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.182721000053789,
+            "p95": 20.626992999950744,
+            "min": 0.43387200003053294,
+            "max": 34.78720400016755,
+            "mean": 4.430121240002336
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 93,
+          "valid_pct": 93.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5138100000294799,
+            "p95": 4.858122999849002,
+            "min": 0.3178710001066065,
+            "max": 8.702715000026728,
+            "mean": 0.9414916299965626
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.7729349999863189,
+            "p95": 6.85108300012871,
+            "min": 0.32195700009651773,
+            "max": 184.93226399982632,
+            "mean": 3.821113419987796
+          }
+        }
+      }
+    },
+    {
+      "package_name": "numpy",
+      "github_url": "https://github.com/numpy/numpy",
+      "ranking": 35,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 0,
+          "ok_pct": 0.0,
+          "found_count": 0,
+          "found_pct": 0.0,
+          "valid_count": 0,
+          "valid_pct": 0.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": null,
+            "p95": null,
+            "min": null,
+            "max": null,
+            "mean": null
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 1,
+          "ok_pct": 1.0,
+          "found_count": 1,
+          "found_pct": 1.0,
+          "valid_count": 1,
+          "valid_pct": 1.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 788.4834390001743,
+            "p95": 788.4834390001743,
+            "min": 788.4834390001743,
+            "max": 788.4834390001743,
+            "mean": 788.4834390001743
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 93,
+          "found_pct": 93.0,
+          "valid_count": 89,
+          "valid_pct": 89.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.0541410001442273,
+            "p95": 238.4718430000703,
+            "min": 0.29196300010880805,
+            "max": 356.41962900012913,
+            "mean": 34.855121080824176
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 16,
+          "ok_pct": 16.0,
+          "found_count": 16,
+          "found_pct": 16.0,
+          "valid_count": 15,
+          "valid_pct": 15.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 5.433234000065568,
+            "p95": 461.02307599994674,
+            "min": 0.8157870001923584,
+            "max": 461.02307599994674,
+            "mean": 35.07241362498803
+          }
+        }
+      }
+    },
+    {
+      "package_name": "open-webui",
+      "github_url": "https://github.com/open-webui/open-webui",
+      "ranking": 36,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 54,
+          "found_pct": 54.0,
+          "valid_count": 54,
+          "valid_pct": 54.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 4.599810000172511,
+            "p95": 70.16412799998761,
+            "min": 1.051186000040616,
+            "max": 490.1379929999621,
+            "mean": 19.345843070701594
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 78,
+          "found_pct": 78.0,
+          "valid_count": 39,
+          "valid_pct": 39.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.7800860000534158,
+            "p95": 17.06294199993863,
+            "min": 0.35156099988853384,
+            "max": 65.64174300001469,
+            "mean": 4.644438549998995
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 85,
+          "found_pct": 85.0,
+          "valid_count": 55,
+          "valid_pct": 55.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.49858800002766657,
+            "p95": 18.759407999823452,
+            "min": 0.3198130000328092,
+            "max": 236.88722399992912,
+            "mean": 4.640332970002419
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 85,
+          "found_pct": 85.0,
+          "valid_count": 35,
+          "valid_pct": 35.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3894769999988057,
+            "p95": 28.595987000016976,
+            "min": 0.2784820001124899,
+            "max": 383.2152050001696,
+            "mean": 6.919845070001429
+          }
+        }
+      }
+    },
+    {
+      "package_name": "openai",
+      "github_url": "https://github.com/openai/openai-python",
+      "ranking": 37,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 89,
+          "found_pct": 89.0,
+          "valid_count": 89,
+          "valid_pct": 89.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 4.046037999842156,
+            "p95": 67.58272199999737,
+            "min": 1.3663999998243526,
+            "max": 1124.1530249999414,
+            "mean": 27.8407241099967
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 93,
+          "found_pct": 93.0,
+          "valid_count": 93,
+          "valid_pct": 93.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.6273759999876347,
+            "p95": 13.95603600008144,
+            "min": 0.27011899987883226,
+            "max": 200.19347500010554,
+            "mean": 5.838041559989051
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5752600000050734,
+            "p95": 17.986406000090938,
+            "min": 0.32134499997482635,
+            "max": 92.96917599999688,
+            "mean": 3.4420094700089976
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.36520599996947567,
+            "p95": 21.867824000082692,
+            "min": 0.24633399993945204,
+            "max": 249.83631800000694,
+            "mean": 6.434822739995525
+          }
+        }
+      }
+    },
+    {
+      "package_name": "pandas",
+      "github_url": "https://github.com/pandas-dev/pandas",
+      "ranking": 39,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 98,
+          "ok_pct": 98.0,
+          "found_count": 74,
+          "found_pct": 74.0,
+          "valid_count": 74,
+          "valid_pct": 74.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 6.45669599998655,
+            "p95": 89.36190700001134,
+            "min": 1.3984479999180621,
+            "max": 1284.5229540000673,
+            "mean": 36.86685428571151
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 76,
+          "found_pct": 76.0,
+          "valid_count": 76,
+          "valid_pct": 76.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.5109729999712727,
+            "p95": 116.5470240000559,
+            "min": 0.3441799999563955,
+            "max": 286.41157100014425,
+            "mean": 18.567522569999255
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 84,
+          "found_pct": 84.0,
+          "valid_count": 77,
+          "valid_pct": 77.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.7024679998485226,
+            "p95": 40.41079500007072,
+            "min": 0.26763599998957943,
+            "max": 269.10950899991803,
+            "mean": 9.190773810014434
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 84,
+          "found_pct": 84.0,
+          "valid_count": 76,
+          "valid_pct": 76.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.166620000049079,
+            "p95": 55.29096100008246,
+            "min": 0.24506299996573944,
+            "max": 374.8193240001001,
+            "mean": 12.644256430014593
+          }
+        }
+      }
+    },
+    {
+      "package_name": "prefect",
+      "github_url": "https://github.com/PrefectHQ/prefect",
+      "ranking": 42,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 60,
+          "found_pct": 60.0,
+          "valid_count": 60,
+          "valid_pct": 60.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 4.587439000033555,
+            "p95": 52.650244999995266,
+            "min": 0.7947799999783456,
+            "max": 172.3828010001398,
+            "mean": 13.756754959581714
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 79,
+          "found_pct": 79.0,
+          "valid_count": 64,
+          "valid_pct": 64.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.1342789998707303,
+            "p95": 7.139826999946308,
+            "min": 0.32337900006496056,
+            "max": 38.93843100013328,
+            "mean": 2.2742766599867537
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 93,
+          "found_pct": 93.0,
+          "valid_count": 72,
+          "valid_pct": 72.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.48394700002063473,
+            "p95": 9.15176600005907,
+            "min": 0.25339500007248716,
+            "max": 151.01437099997383,
+            "mean": 3.588676500003203
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 67,
+          "valid_pct": 67.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.45140300017010304,
+            "p95": 27.74037800008955,
+            "min": 0.24838699982865364,
+            "max": 739.5920520000345,
+            "mean": 18.422584129996267
+          }
+        }
+      }
+    },
+    {
+      "package_name": "pydantic",
+      "github_url": "https://github.com/pydantic/pydantic",
+      "ranking": 43,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 5.1077470000109315,
+            "p95": 32.28244799993263,
+            "min": 1.2563220000174624,
+            "max": 1339.209129999972,
+            "mean": 20.949078369994822
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 90,
+          "valid_pct": 90.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.4293540000380744,
+            "p95": 4.895801999964533,
+            "min": 0.312852999968527,
+            "max": 43.09928599991508,
+            "mean": 2.4826127400001496
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 90,
+          "valid_pct": 90.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.45516700015468814,
+            "p95": 4.665231999979369,
+            "min": 0.2798939999593131,
+            "max": 18.205327000032412,
+            "mean": 1.1707547100081683
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.34049399982905015,
+            "p95": 5.47394299996995,
+            "min": 0.23973499992280267,
+            "max": 54.19854000001578,
+            "mean": 1.5959737700131882
+          }
+        }
+      }
+    },
+    {
+      "package_name": "pytest",
+      "github_url": "https://github.com/pytest-dev/pytest",
+      "ranking": 44,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 91,
+          "found_pct": 91.0,
+          "valid_count": 91,
+          "valid_pct": 91.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.7776960000664985,
+            "p95": 54.50527699986196,
+            "min": 0.7245430001603381,
+            "max": 1831.125080999982,
+            "mean": 28.894285080014015
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 91,
+          "found_pct": 91.0,
+          "valid_count": 90,
+          "valid_pct": 90.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.1954509998304275,
+            "p95": 14.857458000051338,
+            "min": 0.3606950001540099,
+            "max": 133.23484000011376,
+            "mean": 3.9274639699988256
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 91,
+          "found_pct": 91.0,
+          "valid_count": 91,
+          "valid_pct": 91.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5392780001329811,
+            "p95": 8.737389999851075,
+            "min": 0.26663400012694183,
+            "max": 13.078614000050948,
+            "mean": 1.6300482399992688
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 91,
+          "found_pct": 91.0,
+          "valid_count": 90,
+          "valid_pct": 90.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.36377900005390984,
+            "p95": 16.734612999925957,
+            "min": 0.20289000008233415,
+            "max": 416.10840499993174,
+            "mean": 10.095135709993883
+          }
+        }
+      }
+    },
+    {
+      "package_name": "ray",
+      "github_url": "https://github.com/ray-project/ray",
+      "ranking": 47,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 76,
+          "found_pct": 76.0,
+          "valid_count": 76,
+          "valid_pct": 76.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 5.61993600013011,
+            "p95": 61.96309699998892,
+            "min": 1.810177999914231,
+            "max": 1632.0041669998773,
+            "mean": 39.9562956969788
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 86,
+          "found_pct": 86.0,
+          "valid_count": 84,
+          "valid_pct": 84.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.7416170000833517,
+            "p95": 116.05047400007606,
+            "min": 0.34037399996122986,
+            "max": 395.8674269999847,
+            "mean": 18.28444205999631
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 91,
+          "found_pct": 91.0,
+          "valid_count": 86,
+          "valid_pct": 86.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.9994889999234147,
+            "p95": 103.86924399995223,
+            "min": 0.2714209999794548,
+            "max": 183.13273199987634,
+            "mean": 11.491564899999958
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 84,
+          "found_pct": 84.0,
+          "valid_count": 48,
+          "valid_pct": 48.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.8049610000853136,
+            "p95": 31.757647999938854,
+            "min": 0.2516120000564115,
+            "max": 143.14674399997784,
+            "mean": 5.60866247999229
+          }
+        }
+      }
+    },
+    {
+      "package_name": "requests",
+      "github_url": "https://github.com/psf/requests",
+      "ranking": 49,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 92,
+          "found_pct": 92.0,
+          "valid_count": 92,
+          "valid_pct": 92.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.124945000105072,
+            "p95": 66.81200000002718,
+            "min": 0.7741160002296965,
+            "max": 1018.0650060001426,
+            "mean": 21.47360384001786
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 90,
+          "valid_pct": 90.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.00497700006963,
+            "p95": 18.758007000087673,
+            "min": 0.3150370002913405,
+            "max": 67.27835599986065,
+            "mean": 4.170441409974046
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 92,
+          "valid_pct": 92.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.46147200009727385,
+            "p95": 3.224081000098522,
+            "min": 0.28822699960073805,
+            "max": 18.364089999977296,
+            "mean": 0.9376279800153497
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 98,
+          "found_pct": 98.0,
+          "valid_count": 95,
+          "valid_pct": 95.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.380293000034726,
+            "p95": 8.991244999833725,
+            "min": 0.2319329996680608,
+            "max": 34.241950000250654,
+            "mean": 1.518184749993452
+          }
+        }
+      }
+    },
+    {
+      "package_name": "rich",
+      "github_url": "https://github.com/Textualize/rich",
+      "ranking": 50,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 96,
+          "valid_pct": 96.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.677418000075704,
+            "p95": 80.14395100008187,
+            "min": 0.8345460000782623,
+            "max": 947.8161140000338,
+            "mean": 19.432212599976992
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 98,
+          "valid_pct": 98.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.7275729996981681,
+            "p95": 8.417776999976923,
+            "min": 0.3284519998487667,
+            "max": 53.93018399990979,
+            "mean": 2.8901644399729776
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 98,
+          "found_pct": 98.0,
+          "valid_count": 97,
+          "valid_pct": 97.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5885609998586006,
+            "p95": 8.277196000108233,
+            "min": 0.2513020003789279,
+            "max": 13.467902000229515,
+            "mean": 1.3300417199889125
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 98,
+          "valid_pct": 98.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3639189999375958,
+            "p95": 22.092672000326274,
+            "min": 0.23964499996509403,
+            "max": 405.391958999644,
+            "mean": 6.10667675996865
+          }
+        }
+      }
+    },
+    {
+      "package_name": "salt",
+      "github_url": "https://github.com/saltstack/salt",
+      "ranking": 51,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 92,
+          "found_pct": 92.0,
+          "valid_count": 92,
+          "valid_pct": 92.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 3.682262999973318,
+            "p95": 112.97959100011212,
+            "min": 1.2141659999542753,
+            "max": 969.3701109999893,
+            "mean": 39.90884428280925
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.2305909999668074,
+            "p95": 16.770429000189324,
+            "min": 0.38025300000299467,
+            "max": 323.7500909999653,
+            "mean": 6.280352050007423
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 85,
+          "found_pct": 85.0,
+          "valid_count": 83,
+          "valid_pct": 83.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.1410380002416787,
+            "p95": 34.42513099980715,
+            "min": 0.3558069997779967,
+            "max": 173.64290300020002,
+            "mean": 6.213208849985676
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 93,
+          "valid_pct": 93.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.2708479998764233,
+            "p95": 46.21647999965717,
+            "min": 0.2569500002209679,
+            "max": 674.3671199997152,
+            "mean": 13.307875790001162
+          }
+        }
+      }
+    },
+    {
+      "package_name": "scikit-learn",
+      "github_url": "https://github.com/scikit-learn/scikit-learn",
+      "ranking": 52,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 59,
+          "found_pct": 59.0,
+          "valid_count": 59,
+          "valid_pct": 59.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 6.55185799996616,
+            "p95": 249.5632600002864,
+            "min": 0.9604409997336916,
+            "max": 1714.8543729999801,
+            "mean": 54.72026098001152
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 65,
+          "found_pct": 65.0,
+          "valid_count": 60,
+          "valid_pct": 60.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.8743239998002537,
+            "p95": 17.684717000065575,
+            "min": 0.3521519997775613,
+            "max": 29.44198500017592,
+            "mean": 3.532746099999713
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 73,
+          "found_pct": 73.0,
+          "valid_count": 60,
+          "valid_pct": 60.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5810899997413799,
+            "p95": 15.120016999844665,
+            "min": 0.254927000241878,
+            "max": 74.24328199977026,
+            "mean": 4.258021260015994
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 73,
+          "found_pct": 73.0,
+          "valid_count": 62,
+          "valid_pct": 62.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.39685699994151946,
+            "p95": 33.38236599984157,
+            "min": 0.2501510002730356,
+            "max": 122.42173699996783,
+            "mean": 5.9324879599944325
+          }
+        }
+      }
+    },
+    {
+      "package_name": "scipy",
+      "github_url": "https://github.com/scipy/scipy",
+      "ranking": 53,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 50,
+          "found_pct": 50.0,
+          "valid_count": 50,
+          "valid_pct": 50.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 5.904321999878448,
+            "p95": 251.838730000145,
+            "min": 0.9442379996471573,
+            "max": 1452.6417130000482,
+            "mean": 59.5892288686747
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 63,
+          "found_pct": 63.0,
+          "valid_count": 49,
+          "valid_pct": 49.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.8931220001832116,
+            "p95": 38.28429799978039,
+            "min": 0.3203799997208989,
+            "max": 67.94063899997127,
+            "mean": 6.222929549985565
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 77,
+          "found_pct": 77.0,
+          "valid_count": 50,
+          "valid_pct": 50.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.0359029997744074,
+            "p95": 40.64379999999801,
+            "min": 0.2732350003498141,
+            "max": 68.88036999998803,
+            "mean": 5.068946920005146
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 98,
+          "ok_pct": 98.0,
+          "found_count": 76,
+          "found_pct": 76.0,
+          "valid_count": 49,
+          "valid_pct": 49.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.41961099987020134,
+            "p95": 31.644653000057588,
+            "min": 0.2615670000523096,
+            "max": 602.0432959999198,
+            "mean": 11.670146397990516
+          }
+        }
+      }
+    },
+    {
+      "package_name": "scrapy",
+      "github_url": "https://github.com/scrapy/scrapy",
+      "ranking": 54,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 89,
+          "found_pct": 89.0,
+          "valid_count": 89,
+          "valid_pct": 89.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 3.450216000146611,
+            "p95": 59.354745999826264,
+            "min": 0.8874840000316908,
+            "max": 974.8226700003215,
+            "mean": 20.32520443001431
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 91,
+          "valid_pct": 91.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.672014999712701,
+            "p95": 14.34452900002725,
+            "min": 0.32942200004981714,
+            "max": 120.43562000008023,
+            "mean": 3.965640650012574
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 91,
+          "valid_pct": 91.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4749270001411787,
+            "p95": 8.812403000320046,
+            "min": 0.2922420003415027,
+            "max": 19.211671999983082,
+            "mean": 1.4422384799945576
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 98,
+          "valid_pct": 98.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3845589999400545,
+            "p95": 18.91556500004299,
+            "min": 0.23616999988007592,
+            "max": 700.2109879999807,
+            "mean": 11.425789679979061
+          }
+        }
+      }
+    },
+    {
+      "package_name": "sentry-sdk",
+      "github_url": "https://github.com/getsentry/sentry-python",
+      "ranking": 55,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 89,
+          "found_pct": 89.0,
+          "valid_count": 87,
+          "valid_pct": 87.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 3.899652000200149,
+            "p95": 52.881442999932915,
+            "min": 0.8418959996561171,
+            "max": 1310.8356779998758,
+            "mean": 25.604043500015905
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 92,
+          "found_pct": 92.0,
+          "valid_count": 86,
+          "valid_pct": 86.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.2977420001334394,
+            "p95": 11.15056500020728,
+            "min": 0.3263129997321812,
+            "max": 29.03483900036008,
+            "mean": 3.4035648300096
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 86,
+          "valid_pct": 86.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.44945599984203,
+            "p95": 6.5579170000091835,
+            "min": 0.28775600003427826,
+            "max": 12.507336999988183,
+            "mean": 1.2855841000146029
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 87,
+          "valid_pct": 87.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3797120002673182,
+            "p95": 24.669375000030414,
+            "min": 0.2351779999116843,
+            "max": 532.2983420001037,
+            "mean": 10.296079519962404
+          }
+        }
+      }
+    },
+    {
+      "package_name": "setuptools",
+      "github_url": "https://github.com/pypa/setuptools",
+      "ranking": 56,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 92,
+          "found_pct": 92.0,
+          "valid_count": 92,
+          "valid_pct": 92.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 8.708212999863463,
+            "p95": 66.11937799971201,
+            "min": 1.0316670000065642,
+            "max": 1462.7578719996563,
+            "mean": 30.366771313136343
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 92,
+          "found_pct": 92.0,
+          "valid_count": 85,
+          "valid_pct": 85.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.9681539997691289,
+            "p95": 13.705422999919392,
+            "min": 0.3156379998472403,
+            "max": 77.05651200012653,
+            "mean": 4.274234750027972
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 98,
+          "found_pct": 98.0,
+          "valid_count": 97,
+          "valid_pct": 97.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5533590001505218,
+            "p95": 9.517709000192554,
+            "min": 0.29252300009829924,
+            "max": 45.15985100033504,
+            "mean": 2.5087136299998747
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 98,
+          "found_pct": 98.0,
+          "valid_count": 97,
+          "valid_pct": 97.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5391579998104135,
+            "p95": 14.80971299997691,
+            "min": 0.2784329999485635,
+            "max": 191.77271800026574,
+            "mean": 4.272586890019738
+          }
+        }
+      }
+    },
+    {
+      "package_name": "sqlalchemy",
+      "github_url": "https://github.com/sqlalchemy/sqlalchemy",
+      "ranking": 59,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 49,
+          "found_pct": 49.0,
+          "valid_count": 49,
+          "valid_pct": 49.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 5.096374000004289,
+            "p95": 159.63502699969467,
+            "min": 1.0035860000243702,
+            "max": 1228.7221540000246,
+            "mean": 40.79041570710413
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.7062560000340454,
+            "p95": 158.40090499978032,
+            "min": 0.35580600024331943,
+            "max": 407.40173099993626,
+            "mean": 23.035876319995623
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 91,
+          "found_pct": 91.0,
+          "valid_count": 49,
+          "valid_pct": 49.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.8821719998195476,
+            "p95": 73.01300800008903,
+            "min": 0.2702300002965785,
+            "max": 266.9862259999718,
+            "mean": 13.460311320004621
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 0,
+          "ok_pct": 0.0,
+          "found_count": 0,
+          "found_pct": 0.0,
+          "valid_count": 0,
+          "valid_pct": 0.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": null,
+            "p95": null,
+            "min": null,
+            "max": null,
+            "mean": null
+          }
+        }
+      }
+    },
+    {
+      "package_name": "starlette",
+      "github_url": "https://github.com/encode/starlette",
+      "ranking": 61,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.987652999763668,
+            "p95": 59.198882000146114,
+            "min": 0.7839610002520203,
+            "max": 908.4235450000051,
+            "mean": 18.134540710034344
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 93,
+          "valid_pct": 93.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.971447999949305,
+            "p95": 11.666980999962107,
+            "min": 0.3496979998089955,
+            "max": 37.29377000036038,
+            "mean": 3.463224950019139
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5366049999793177,
+            "p95": 6.354431000090699,
+            "min": 0.285683000129211,
+            "max": 32.01248799996392,
+            "mean": 1.516150160023244
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3500879997773154,
+            "p95": 9.214960999997857,
+            "min": 0.23637000003873254,
+            "max": 184.3480699999418,
+            "mean": 4.799471100000119
+          }
+        }
+      }
+    },
+    {
+      "package_name": "streamlit",
+      "github_url": "https://github.com/streamlit/streamlit",
+      "ranking": 62,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 72,
+          "found_pct": 72.0,
+          "valid_count": 72,
+          "valid_pct": 72.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 3.8032309998925484,
+            "p95": 98.59686299978421,
+            "min": 0.9878229998321331,
+            "max": 1153.7061159997393,
+            "mean": 36.131560540015926
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 80,
+          "found_pct": 80.0,
+          "valid_count": 56,
+          "valid_pct": 56.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.6020010002648633,
+            "p95": 11.521716000061133,
+            "min": 0.34928700006275903,
+            "max": 22.112182999990182,
+            "mean": 2.847687980001865
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 81,
+          "valid_pct": 81.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.7487230000151612,
+            "p95": 30.063298000186478,
+            "min": 0.359822000064014,
+            "max": 156.01051700014068,
+            "mean": 6.575041640007839
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 89,
+          "found_pct": 89.0,
+          "valid_count": 71,
+          "valid_pct": 71.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3609840000535769,
+            "p95": 15.82815199981269,
+            "min": 0.2677560000847734,
+            "max": 1491.5306180000698,
+            "mean": 18.387910670003293
+          }
+        }
+      }
+    },
+    {
+      "package_name": "sympy",
+      "github_url": "https://github.com/sympy/sympy",
+      "ranking": 63,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 96,
+          "valid_pct": 96.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 11.133111000162899,
+            "p95": 166.36827299998913,
+            "min": 0.933091000206332,
+            "max": 559.7182530000282,
+            "mean": 34.90304410104617
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 97,
+          "found_pct": 97.0,
+          "valid_count": 95,
+          "valid_pct": 95.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.0461980000400217,
+            "p95": 42.39583799972024,
+            "min": 0.35499599971444695,
+            "max": 276.104389000011,
+            "mean": 8.580788900012521
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 98,
+          "found_pct": 98.0,
+          "valid_count": 97,
+          "valid_pct": 97.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.1966110000685148,
+            "p95": 68.37926799971683,
+            "min": 0.3033990001313214,
+            "max": 189.2226230002052,
+            "mean": 9.789812220005842
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 98,
+          "found_pct": 98.0,
+          "valid_count": 97,
+          "valid_pct": 97.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.9393759996783047,
+            "p95": 154.1151359997457,
+            "min": 0.26443099977768725,
+            "max": 841.186099999959,
+            "mean": 28.972011900036705
+          }
+        }
+      }
+    },
+    {
+      "package_name": "tensorflow",
+      "github_url": "https://github.com/tensorflow/tensorflow",
+      "ranking": 64,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 96,
+          "ok_pct": 96.0,
+          "found_count": 72,
+          "found_pct": 72.0,
+          "valid_count": 72,
+          "valid_pct": 72.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 3.64037899998948,
+            "p95": 25.38780200029578,
+            "min": 0.8369689999199181,
+            "max": 300.4551580002044,
+            "mean": 10.23882117709718
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 80,
+          "found_pct": 80.0,
+          "valid_count": 75,
+          "valid_pct": 75.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.3084569995953643,
+            "p95": 21.15553999965414,
+            "min": 0.3634889999375446,
+            "max": 230.4769639999904,
+            "mean": 6.004242109997904
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 83,
+          "found_pct": 83.0,
+          "valid_count": 75,
+          "valid_pct": 75.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.9097219999603112,
+            "p95": 10.706668999773683,
+            "min": 0.31592799996360554,
+            "max": 49.422342000070785,
+            "mean": 3.2624435999969137
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 83,
+          "found_pct": 83.0,
+          "valid_count": 74,
+          "valid_pct": 74.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.45184900000094785,
+            "p95": 26.661474000320595,
+            "min": 0.23741099994367687,
+            "max": 1551.7513909999252,
+            "mean": 21.69897055002366
+          }
+        }
+      }
+    },
+    {
+      "package_name": "transformers",
+      "github_url": "https://github.com/huggingface/transformers",
+      "ranking": 69,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 9,
+          "ok_pct": 9.0,
+          "found_count": 5,
+          "found_pct": 5.0,
+          "valid_count": 5,
+          "valid_pct": 5.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 134.59815800024444,
+            "p95": 1097.2030519997134,
+            "min": 6.210413999724551,
+            "max": 1097.2030519997134,
+            "mean": 294.139673222263
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 63,
+          "found_pct": 63.0,
+          "valid_count": 56,
+          "valid_pct": 56.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.7329350000873092,
+            "p95": 91.50703999966936,
+            "min": 0.2893580003728857,
+            "max": 1468.551725999987,
+            "mean": 36.38163733337547
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 73,
+          "found_pct": 73.0,
+          "valid_count": 61,
+          "valid_pct": 61.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.896517999943171,
+            "p95": 170.4012820000571,
+            "min": 0.31775999968886026,
+            "max": 1134.5988690000013,
+            "mean": 39.778244719987015
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 98,
+          "ok_pct": 98.0,
+          "found_count": 66,
+          "found_pct": 66.0,
+          "valid_count": 54,
+          "valid_pct": 54.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5233000001680921,
+            "p95": 18.986076000146568,
+            "min": 0.33178100011355127,
+            "max": 1784.018043999822,
+            "mean": 26.214624153087186
+          }
+        }
+      }
+    },
+    {
+      "package_name": "trio",
+      "github_url": "https://github.com/python-trio/trio",
+      "ranking": 70,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 83,
+          "found_pct": 83.0,
+          "valid_count": 83,
+          "valid_pct": 83.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 4.578953999953228,
+            "p95": 48.532357000112825,
+            "min": 0.9087349999390426,
+            "max": 1063.7401459998728,
+            "mean": 22.006012570018356
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 93,
+          "found_pct": 93.0,
+          "valid_count": 87,
+          "valid_pct": 87.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.6653049997330527,
+            "p95": 11.543359999905078,
+            "min": 0.3380709999873943,
+            "max": 49.09919500005344,
+            "mean": 3.2361723000030906
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 96,
+          "found_pct": 96.0,
+          "valid_count": 91,
+          "valid_pct": 91.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4746060003526509,
+            "p95": 6.681841999579774,
+            "min": 0.2868450001187739,
+            "max": 12.76127200026167,
+            "mean": 1.245949909985029
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 98,
+          "found_pct": 98.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3765770002246427,
+            "p95": 10.55699900007312,
+            "min": 0.23046199976306525,
+            "max": 47.90275699997437,
+            "mean": 1.6748847799726718
+          }
+        }
+      }
+    },
+    {
+      "package_name": "typer",
+      "github_url": "https://github.com/tiangolo/typer",
+      "ranking": 71,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 98,
+          "found_pct": 98.0,
+          "valid_count": 98,
+          "valid_pct": 98.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.3100920002434577,
+            "p95": 31.798686999991332,
+            "min": 1.1019570001735701,
+            "max": 798.7469209997471,
+            "mean": 15.291372409969881
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 99,
+          "valid_pct": 99.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.6541589998269046,
+            "p95": 7.076678999965225,
+            "min": 0.3764680000131193,
+            "max": 40.60130099969683,
+            "mean": 2.3721272300008422
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 99,
+          "valid_pct": 99.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5469960001391883,
+            "p95": 5.829091999657976,
+            "min": 0.30237800001486903,
+            "max": 14.00401699993381,
+            "mean": 1.0882075199742758
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 99,
+          "valid_pct": 99.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3403290002097492,
+            "p95": 14.616941999975097,
+            "min": 0.22158899992064107,
+            "max": 84.75852599985956,
+            "mean": 2.437889980001273
+          }
+        }
+      }
+    },
+    {
+      "package_name": "urllib3",
+      "github_url": "https://github.com/urllib3/urllib3",
+      "ranking": 73,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 82,
+          "found_pct": 82.0,
+          "valid_count": 82,
+          "valid_pct": 82.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 4.6954529998401995,
+            "p95": 41.25234699995417,
+            "min": 0.8320820002154505,
+            "max": 1445.7134499998574,
+            "mean": 24.843023949970302
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 95,
+          "found_pct": 95.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.301849000104994,
+            "p95": 20.72709300000497,
+            "min": 0.35150099984093686,
+            "max": 136.72827500022322,
+            "mean": 6.762284309979805
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 96,
+          "valid_pct": 96.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.486070000079053,
+            "p95": 7.357500000125583,
+            "min": 0.3078660001847311,
+            "max": 19.495269999879383,
+            "mean": 1.5000039699498302
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 97,
+          "valid_pct": 97.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4306880000513047,
+            "p95": 12.503725999977178,
+            "min": 0.26401100012662937,
+            "max": 448.61143300022377,
+            "mean": 6.547024549990965
+          }
+        }
+      }
+    },
+    {
+      "package_name": "uvicorn",
+      "github_url": "https://github.com/encode/uvicorn",
+      "ranking": 74,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 89,
+          "found_pct": 89.0,
+          "valid_count": 89,
+          "valid_pct": 89.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.344922999782284,
+            "p95": 100.50266200005353,
+            "min": 0.8874349996403907,
+            "max": 433.650119000049,
+            "mean": 17.908573050008272
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 90,
+          "found_pct": 90.0,
+          "valid_count": 89,
+          "valid_pct": 89.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.675682000040979,
+            "p95": 10.916196999914973,
+            "min": 0.26474200012671645,
+            "max": 106.51297999993403,
+            "mean": 4.070035889999417
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 92,
+          "found_pct": 92.0,
+          "valid_count": 88,
+          "valid_pct": 88.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.490596999952686,
+            "p95": 6.229275999885431,
+            "min": 0.2282279997416481,
+            "max": 199.5499990002827,
+            "mean": 3.2271316600190403
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 93,
+          "found_pct": 93.0,
+          "valid_count": 91,
+          "valid_pct": 91.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4032880001432204,
+            "p95": 6.395171999884042,
+            "min": 0.23945400016600615,
+            "max": 394.7893250001471,
+            "mean": 5.211714060023951
+          }
+        }
+      }
+    },
+    {
+      "package_name": "wheel",
+      "github_url": "https://github.com/pypa/wheel",
+      "ranking": 75,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 91,
+          "found_pct": 91.0,
+          "valid_count": 91,
+          "valid_pct": 91.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.446413000143366,
+            "p95": 80.06929000021046,
+            "min": 0.8816250001473236,
+            "max": 460.08247500003563,
+            "mean": 20.410999059949972
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 94,
+          "found_pct": 94.0,
+          "valid_count": 94,
+          "valid_pct": 94.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.9069690001742856,
+            "p95": 10.803073999795743,
+            "min": 0.3619510002863535,
+            "max": 19.73771900020438,
+            "mean": 3.5956403699901784
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 100,
+          "found_pct": 100.0,
+          "valid_count": 100,
+          "valid_pct": 100.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5774050000582065,
+            "p95": 8.6416070002997,
+            "min": 0.308155999846349,
+            "max": 19.636204000107682,
+            "mean": 1.9570246999728624
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 100,
+          "found_pct": 100.0,
+          "valid_count": 100,
+          "valid_pct": 100.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.3846199997497024,
+            "p95": 12.615222000022186,
+            "min": 0.2245129999209894,
+            "max": 42.39309000013236,
+            "mean": 2.171417469990047
+          }
+        }
+      }
+    },
+    {
+      "package_name": "yt-dlp",
+      "github_url": "https://github.com/yt-dlp/yt-dlp",
+      "ranking": 78,
+      "error": null,
+      "metrics": {
+        "pyright": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 99,
+          "ok_pct": 99.0,
+          "found_count": 98,
+          "found_pct": 98.0,
+          "valid_count": 98,
+          "valid_pct": 98.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 2.965495999887935,
+            "p95": 39.726764999613806,
+            "min": 0.9486749995630817,
+            "max": 562.1988909997526,
+            "mean": 12.15268995959221
+          }
+        },
+        "pyrefly": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 99,
+          "valid_pct": 99.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 1.202371000090352,
+            "p95": 6.369232999986707,
+            "min": 0.3674139998111059,
+            "max": 16.564561999985017,
+            "mean": 2.297238189980817
+          }
+        },
+        "ty": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 99,
+          "valid_pct": 99.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.5142219997651409,
+            "p95": 6.008529000155249,
+            "min": 0.3091169996878307,
+            "max": 9.200335000059567,
+            "mean": 1.393649829988135
+          }
+        },
+        "zuban": {
+          "ok": true,
+          "runs": 100,
+          "ok_count": 100,
+          "ok_pct": 100.0,
+          "found_count": 99,
+          "found_pct": 99.0,
+          "valid_count": 99,
+          "valid_pct": 99.0,
+          "errors": 0,
+          "latency_ms": {
+            "p50": 0.4046349999953236,
+            "p95": 7.314333000067563,
+            "min": 0.2719829999477952,
+            "max": 119.26385900005698,
+            "mean": 3.198889169989343
+          }
+        }
+      }
+    }
+  ],
+  "os": "ubuntu"
+}
